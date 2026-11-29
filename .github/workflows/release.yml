@@ -1,13 +1,14 @@
 name: SinSuite release
 
 # Builds the installers and publishes them as a GitHub release.
-# - Push a tag like v1.2.3 to publish a release (the tag must match [workspace.package] version).
+# - Publish a release on GitHub (tag like v1.2.3, matching [workspace.package] version) and the
+#   installers are built and attached to it.
 # - Or run it by hand from the Actions tab to just build and download the installers.
 # The SinSuite Launcher and each app's updater download from these releases.
 
 on:
-  push:
-    tags: ["v*"]
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -52,7 +53,7 @@ jobs:
   release:
     name: Publish release
     needs: [windows]
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: github.event_name == 'release'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -63,5 +64,5 @@ jobs:
         run: cd dist && sha256sum * > SHA256SUMS.txt
       - uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ github.event.release.tag_name }}
           files: dist/*
-          generate_release_notes: true
