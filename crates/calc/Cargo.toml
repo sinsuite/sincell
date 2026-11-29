@@ -1,0 +1,17 @@
+[package]
+name = "sincell-calc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SinCell calculation engine: dependency graph, recalculation, evaluator, dynamic arrays"
+
+[lints]
+workspace = true
+
+[dependencies]
+sincell-core = { workspace = true }
+sincell-formula = { workspace = true }
+sincell-functions = { workspace = true }
+sincell-numfmt = { workspace = true }
+sincell-model = { workspace = true }
+log = { workspace = true }

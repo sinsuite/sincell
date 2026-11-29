@@ -1,0 +1,150 @@
+{
+  "id": "sincell",
+  "name": "SinCell",
+  "upgradeCode": "5511327B-F305-41BE-92D0-EB84944E7C4D",
+  "sources": [
+    "sincell.wxs"
+  ],
+  "icon": "assets/app-icon/sincell.ico",
+  "localization": [],
+  "extensions": [],
+  "payloads": [
+    "sincell-cli.exe",
+    "sincell.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\sincell.exe",
+      "",
+      "[#SincellExe]"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SinCell.Workbook",
+      "",
+      "SinCell Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SinCell.Workbook\\DefaultIcon",
+      "",
+      "\"[#SincellExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SinCell.Workbook\\shell\\open\\command",
+      "",
+      "\"[#SincellExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SinCell.TextData",
+      "",
+      "SinCell Text Data"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SinCell.TextData\\DefaultIcon",
+      "",
+      "\"[#SincellExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SinCell.TextData\\shell\\open\\command",
+      "",
+      "\"[#SincellExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsx\\OpenWithProgids",
+      "SinCell.Workbook",
+      "SinCell.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsm\\OpenWithProgids",
+      "SinCell.Workbook",
+      "SinCell.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsb\\OpenWithProgids",
+      "SinCell.Workbook",
+      "SinCell.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.ods\\OpenWithProgids",
+      "SinCell.Workbook",
+      "SinCell.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.csv\\OpenWithProgids",
+      "SinCell.TextData",
+      "SinCell.TextData"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.tsv\\OpenWithProgids",
+      "SinCell.TextData",
+      "SinCell.TextData"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Capabilities",
+      "ApplicationName",
+      "SinCell"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Capabilities",
+      "ApplicationDescription",
+      "Open-source spreadsheet for .xlsx, CSV and TSV files"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Capabilities\\FileAssociations",
+      ".xlsx",
+      "SinCell.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Capabilities\\FileAssociations",
+      ".xlsm",
+      "SinCell.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Capabilities\\FileAssociations",
+      ".csv",
+      "SinCell.TextData"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Capabilities\\FileAssociations",
+      ".tsv",
+      "SinCell.TextData"
+    ],
+    [
+      "-1",
+      "Software\\RegisteredApplications",
+      "SinCell",
+      "Software\\SinCell\\Capabilities"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Installer",
+      "DesktopShortcut",
+      "[DESKTOPSHORTCUT]"
+    ],
+    [
+      "-1",
+      "Software\\SinCell\\Installer",
+      "DesktopShortcutComponent",
+      "#1"
+    ]
+  ],
+  "mode": "dualScope"
+}

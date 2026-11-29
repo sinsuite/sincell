@@ -1,0 +1,16 @@
+[package]
+name = "sincell-chart"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SinCell charts: data resolution, layout into toolkit-free primitives, sparklines and a small rasteriser"
+
+[lints]
+workspace = true
+
+[dependencies]
+sincell-core = { workspace = true }
+sincell-model = { workspace = true }
+sincell-calc = { workspace = true }
+sincell-numfmt = { workspace = true }
+serde = { workspace = true }

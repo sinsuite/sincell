@@ -1,0 +1,13 @@
+[package]
+name = "sincell-functions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SinCell worksheet function library: math, statistics, text, dates, lookup, financial, engineering"
+
+[lints]
+workspace = true
+
+[dependencies]
+sincell-core = { workspace = true }
+regex = { workspace = true }

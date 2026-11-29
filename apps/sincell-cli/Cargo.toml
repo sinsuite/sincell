@@ -1,0 +1,24 @@
+[package]
+name = "sincell-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SinCell command line: inspect, convert, evaluate, script and serve MCP without a window"
+publish = false
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "sincell-cli"
+path = "src/main.rs"
+
+[dependencies]
+sincell-sandbox = { workspace = true }
+sincell-engine = { workspace = true }
+sincell-mcp = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }
+# `check`: validating the packages SinCell writes (content types, relationships).
+zip = { workspace = true }
+quick-xml = { workspace = true }

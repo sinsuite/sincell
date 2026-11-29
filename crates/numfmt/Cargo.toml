@@ -1,0 +1,12 @@
+[package]
+name = "sincell-numfmt"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SinCell number formats: Excel format codes, General display, TEXT()"
+
+[lints]
+workspace = true
+
+[dependencies]
+sincell-core = { workspace = true }

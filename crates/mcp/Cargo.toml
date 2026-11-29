@@ -1,0 +1,15 @@
+[package]
+name = "sincell-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SinCell MCP server: JSON-RPC 2.0 over stdio, driving a running app or a headless session"
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-mcp-server = { workspace = true }
+sincell-engine = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }
