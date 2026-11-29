@@ -1133,7 +1133,7 @@ version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21"
 
 [[package]]
-name = "craft-sincell-format"
+name = "craft-gridcraft-format"
 version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=8fa4db64a9bb943520259ea95331a303ba788f21#8fa4db64a9bb943520259ea95331a303ba788f21"
 dependencies = [
@@ -2920,7 +2920,7 @@ name = "sincell-engine"
 version = "0.19.1"
 dependencies = [
  "craft-csv",
- "craft-sincell-format",
+ "craft-gridcraft-format",
  "sincell-calc",
  "sincell-chart",
  "sincell-core",

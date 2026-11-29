@@ -1,5 +1,5 @@
 //! Byte-for-byte checks on the native JSON workbook (`.json`, `.scjson`). The files in
-//! `crates/engine/tests/golden` were written before the format moved to `craft-sincell-format`
+//! `crates/engine/tests/golden` were written before the format moved to `craft-gridcraft-format`
 //! (storytold/craft-libs). Saving the same workbook must give the same bytes, and opening a
 //! golden file and saving it again must give it back.
 //! `SINCELL_BLESS_GOLDEN=1` rewrites them. Only do that for a deliberate format change.

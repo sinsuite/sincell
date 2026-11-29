@@ -22,7 +22,7 @@ thiserror = { workspace = true }
 log = { workspace = true }
 sincell-xlsx = { workspace = true }
 craft-csv = { workspace = true }
-craft-sincell-format = { workspace = true }
+craft-gridcraft-format = { workspace = true }
 sincell-chart = { workspace = true }
 sincell-pdf = { workspace = true }
 sincell-math = { workspace = true }
